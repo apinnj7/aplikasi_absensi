@@ -16,7 +16,7 @@
 
 
 -- Dumping database structure for absensi_labor
-CREATE DATABASE IF NOT EXISTS `absensi_labor` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_0900_ai_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
+CREATE DATABASE IF NOT EXISTS `absensi_labor` /*!40100 DEFAULT CHARACTER SET utf8mb4 COLLATE utf8mb4_unicode_ci */ /*!80016 DEFAULT ENCRYPTION='N' */;
 USE `absensi_labor`;
 
 -- Dumping structure for table absensi_labor.admin
