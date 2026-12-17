@@ -150,7 +150,7 @@ if(isset($_POST['login'])){
   }
   
   .logo-text p {
-    color: rgba(255, 251, 40, 0.9);
+    color: rgba(47, 40, 255, 0.9);
     text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
     font-size: 12px;
     margin: 0;
