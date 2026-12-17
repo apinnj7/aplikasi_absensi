@@ -141,7 +141,7 @@ if(isset($_POST['login'])){
   }
   
   .logo-text h3 {
-    color: rgba(19, 236, 236, 0.9);
+    color: rgba(255, 243, 20, 0.9);
     text-shadow: 2px 2px 4px rgba(0,0,0,0.4);
     font-size: 20px;
     margin: 0;
